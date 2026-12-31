@@ -1,4 +1,7 @@
 # TexShrink — Texture Optimizer for Godot
+## Download
+
+[Download Latest Release](https://github.com/ARKANnnur/compres_and_converter_image/releases/latest)
 
 **English** · [Bahasa Indonesia](README.id.md)
 
