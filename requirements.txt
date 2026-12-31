@@ -1,0 +1,7 @@
+# Dependensi runtime TexShrink (Python)
+# Di Fedora bisa juga lewat paket sistem: python3-pyside6 python3-pillow
+PySide6>=6.5
+Pillow>=10.0
+
+# Hanya dibutuhkan untuk menjalankan unit test (fixture gambar)
+# numpy>=1.24

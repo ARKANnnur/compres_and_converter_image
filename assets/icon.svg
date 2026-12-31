@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="url(#bg)"/>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="url(#sheen)"/>
+  <!-- textur / tile grid -->
+  <g opacity="0.92">
+    <rect x="46" y="46" width="76" height="76" rx="14" fill="#ffffff" opacity="0.95"/>
+    <rect x="134" y="46" width="76" height="76" rx="14" fill="#ffffff" opacity="0.55"/>
+    <rect x="46" y="134" width="76" height="76" rx="14" fill="#ffffff" opacity="0.55"/>
+    <rect x="134" y="134" width="76" height="76" rx="14" fill="#0f172a" opacity="0.35"/>
+  </g>
+  <!-- panah kompres ke bawah -->
+  <g>
+    <rect x="114" y="78" width="28" height="74" rx="10" fill="#0f172a" opacity="0.85"/>
+    <path d="M96 142 L160 142 L128 186 Z" fill="#0f172a" opacity="0.85"/>
+  </g>
+  <line x1="94" y1="198" x2="162" y2="198" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.95"/>
+</svg>

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.orig
+*.tmp
+.venv/
+
+# build / release artifacts (upload ke GitHub Releases, jangan di-commit)
+build/
+dist/
+*.spec
